@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//IISSO//Spooky & Sweet//EN
+BEGIN:VEVENT
+UID:iisso-spooky-sweet-2025@example.com
+DTSTAMP:20250701T120000Z
+DTSTART:20251030T163000
+DTEND:20251030T180000
+SUMMARY:Spooky & Sweet — IISSO Halloween Event
+LOCATION:ERIC Building, 3rd Floor Atrium
+DESCRIPTION:Half spooky. Half sweet. Games, photo wall, food, and a raffle ($200+ in prizes, $100 Amazon GC).
+END:VEVENT
+END:VCALENDAR
